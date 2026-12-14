@@ -1,0 +1,8 @@
+1. The dataset selected was my personal Spotify Extended Streaming History, downloaded from Spotify. 10,243 play histories were obtained overall with 24 features, including: song/artist/album name, date, milliseconds played, listening device, if a song was skipped, shuffled, or played offline.  The primary task is to recover patterns in listening behavior, and investigate how these change over time. I'm curious if unsupervised learning methods can identify changes in my personal musical taste and listening habits; this would be of interest to the music industry in identifying such patterns amongst large populations. 
+
+2. UMAP
+
+3. I will compare against PCA and NMF (as well as no dimensionality reduction). The transformed data will be evaluated using K-means clustering, and the silhouette score will be used to evaluate the efficacy of the methods. 
+
+4. I expect that UMAP will have the highest silhouette score after K-means clustering, compared to PCA and NMF. Compared to PCA, I expect UMAP will find more meaningful nonlinear local structure that PCA's linearity cannot separate out. I expect NMF to be more interpretable than PCA, but I expect UMAP to still to offer better visualizations and to be better at finding nonlinear structure. 
+
